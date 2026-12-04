@@ -4,6 +4,10 @@ import { writeFileSync } from "node:fs";
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
 
+// Basis (fresh, Dec 4 ~15:55 Beijing): BTC ~$50,376, after a flush from
+// ~$59,600 to a $50,192 low on the quantum-encryption scare; Dec 3 close
+// $51,956. Call: partial bounce toward the $52,884 realized price by
+// 21:00 WIB Dec 5, capped under the $55,500 level; wrong if $50,192 breaks.
 function entry(): string {
   return "Bitcoin trades at $52,400 at 21:00 WIB on Dec 5. After the Dec 3-4 flush from $59,600 to a $50,192 low on the quantum scare, sellers are spent and the low held; expect a dead-cat bounce toward $52,884 realized price, capped under $55,500. Wrong if $50,192 breaks: $48,000 next.";
 }
